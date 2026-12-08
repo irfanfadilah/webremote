@@ -21,7 +21,7 @@ Run the following commands to install the plugin:
 
 ```bash
 # Download the plugin
-curl -L https://github.com/irfanfadilah/webremote/releases/download/v1.0.0/webremote.zip -o webremote.zip
+curl -L https://github.com/irfanfadilah/webremote/releases/download/v2.0.0/webremote.zip -o webremote.zip
 
 # Create plugin directory if it doesn't exist
 mkdir -p ~/.local/share/rhythmbox/plugins
